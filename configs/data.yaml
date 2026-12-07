@@ -1,0 +1,59 @@
+sources:
+  - name: fastapi
+    repo: https://github.com/fastapi/fastapi
+    docs_paths:
+      - docs/en/docs
+      - docs/ru/docs
+    license: MIT
+    topic: web-framework
+    notes: ""
+
+  - name: langgraph
+    repo: https://github.com/langchain-ai/langgraph
+    docs_url: https://github.com/langchain-ai/docs
+    docs_paths:
+      - src/oss/langgraph
+    license: MIT
+    topic: agent-orchestration
+    notes: "Docs moved to langchain-ai/docs (Mintlify .mdx)"
+
+  - name: langchain
+    repo: https://github.com/langchain-ai/langchain
+    docs_url: https://github.com/langchain-ai/docs
+    docs_paths:
+      - src/oss/langchain
+    license: MIT
+    topic: agent-framework
+    notes: "Docs moved to langchain-ai/docs (Mintlify .mdx)"
+
+  - name: transformers
+    repo: https://github.com/huggingface/transformers
+    docs_paths:
+      - docs/source
+    license: Apache-2.0
+    topic: nlp
+    notes: ""
+
+  - name: pytorch
+    repo: https://github.com/pytorch/pytorch
+    docs_paths:
+      - docs
+    license: BSD-3-Clause
+    topic: deep-learning
+    notes: ""
+
+  - name: scikit-learn
+    repo: https://github.com/scikit-learn/scikit-learn
+    docs_paths:
+      - doc
+    license: BSD-3-Clause
+    topic: ml
+    notes: ""
+
+  - name: pandas
+    repo: https://github.com/pandas-dev/pandas
+    docs_paths:
+      - doc/source
+    license: BSD-3-Clause
+    topic: data-analysis
+    notes: ""
